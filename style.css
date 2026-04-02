@@ -1,0 +1,315 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5faff;
+  color: #333;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #023e8a;
+  padding: 15px 30px;
+  color: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: 2px solid white;
+  object-fit: cover;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  position: relative;
+}
+
+/* LINHA ANIMADA MENU */
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #00b4d8;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('img/fundo.jpg') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  backdrop-filter: blur(10px);
+  background: rgba(0,0,0,0.4);
+  color: white;
+  text-align: center;
+  padding: 40px;
+  border-radius: 15px;
+}
+
+.hero-logo {
+  width: 90px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+  border: 3px solid white;
+}
+
+.overlay h1 {
+  font-size: 48px;
+  letter-spacing: 2px;
+}
+
+.overlay p {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+/* BOTÕES */
+.hero-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+button, .btn-secundario, .btn-instagram {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+button {
+  background: #00b4d8;
+}
+
+.btn-secundario {
+  border: 2px solid white;
+}
+
+.btn-instagram {
+  background: linear-gradient(45deg, #fd5949, #d6249f, #285AEB);
+}
+
+button:hover, .btn-secundario:hover, .btn-instagram:hover {
+  transform: scale(1.08);
+}
+
+/* SEÇÕES */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 0.6s;
+}
+
+.section.mostrar {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* TÍTULOS */
+h2 {
+  font-size: 32px;
+  color: #023e8a;
+  margin-bottom: 15px;
+}
+
+h2::after {
+  content: "";
+  width: 50px;
+  height: 3px;
+  background: #00b4d8;
+  display: block;
+  margin: 10px auto;
+}
+
+/* BENEFÍCIOS */
+.beneficios-box {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.beneficio {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.beneficio:hover {
+  transform: translateY(-10px);
+}
+
+/* SOBRE */
+.sobre-container {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  text-align: left;
+}
+
+.sobre-texto {
+  max-width: 500px;
+}
+
+.sobre-texto p {
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.sobre-img img {
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 250px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 4px 10px rgba(36, 26, 105, 0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 10px 0;
+}
+
+/* NÚMEROS */
+.numeros {
+  display: flex;
+  justify-content: space-around;
+  background: #023e8a;
+  color: white;
+  padding: 40px 20px;
+}
+
+.numero h2 {
+  font-size: 40px;
+}
+
+/* DEPOIMENTOS */
+.depoimentos .card {
+  padding: 20px;
+  font-style: italic;
+}
+
+.depoimentos h4 {
+  margin-top: 10px;
+}
+
+/* MAPA */
+.mapa iframe {
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* FOOTER */
+footer {
+  background: #023e8a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .sobre-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .sobre-img img {
+    width: 100%;
+  }
+
+  .numeros {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+.endereco p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.endereco {
+  background: #eaf6ff;
+  border-radius: 10px;
+}
